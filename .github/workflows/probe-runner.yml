@@ -1,0 +1,12 @@
+name: runner probe
+on: workflow_dispatch:
+jobs:
+  probe:
+    runs-on: macos-15
+    timeout-minutes: 8
+    steps:
+      - run: |
+          sw_vers
+          uname -m
+          ls -d /Applications/Xcode*.app
+          df -h /
